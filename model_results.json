@@ -1,0 +1,19 @@
+{
+  "rmse": 2.109,
+  "mae": 1.106,
+  "r2": 0.616,
+  "accuracy_within_1_month": "62.5%",
+  "feature_importances": {
+    "area_sqm": 0.0367,
+    "frontage_m": 0.0232,
+    "price": 0.0184,
+    "price_per_sqm": 0.0418,
+    "is_corner": 0.0385,
+    "is_south_ripley": 0.297,
+    "release_month_num": 0.0878,
+    "base_demand_index": 0.4069,
+    "eoi_buildup": 0.0497,
+    "providence_overflow": 0.0,
+    "rate_env": 0.0
+  }
+}
